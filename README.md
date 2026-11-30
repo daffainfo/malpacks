@@ -8,18 +8,18 @@ Find malicious packages in your projects, on your machine and in your GitHub rep
 <!-- malpacks:counts:start -->
 | Ecosystem | Malicious packages |
 | --- | ---: |
-| npm | 228,935 |
-| PyPI | 12,702 |
+| npm | 228,940 |
+| PyPI | 12,704 |
 | RubyGems | 4,349 |
-| NuGet | 782 |
+| NuGet | 786 |
 | crates.io | 26 |
 | Go | 20 |
 | VS Code | 20 |
 | Maven | 2 |
 | Packagist | 1 |
-| **Total** | **246,837** |
+| **Total** | **246,848** |
 
-_Last synced: 2026-11-29T03:33:01Z_
+_Last synced: 2026-11-30T03:36:45Z_
 <!-- malpacks:counts:end -->
 
 ## Installation
