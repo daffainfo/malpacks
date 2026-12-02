@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T03:43:26Z",
-  "total": 246877,
-  "size_mb": 28.31,
+  "generated_at": "2026-12-02T03:40:37Z",
+  "total": 247021,
+  "size_mb": 28.33,
   "ecosystems": {
-    "npm": 228967,
-    "pypi": 12706,
+    "npm": 229108,
+    "pypi": 12709,
     "gem": 4349,
     "nuget": 786,
     "cargo": 26,
@@ -14,8 +14,8 @@
     "composer": 1
   },
   "sources": {
-    "ossf": 242052,
-    "datadog": 4030,
+    "ossf": 242199,
+    "datadog": 4027,
     "curated": 795
   },
   "upstream": [
