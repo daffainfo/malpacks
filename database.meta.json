@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T03:39:12Z",
-  "total": 248046,
+  "generated_at": "2026-12-12T03:37:48Z",
+  "total": 248058,
   "size_mb": 28.47,
   "ecosystems": {
-    "npm": 230081,
+    "npm": 230093,
     "pypi": 12740,
     "gem": 4369,
     "nuget": 786,
@@ -14,8 +14,8 @@
     "composer": 1
   },
   "sources": {
-    "ossf": 243022,
-    "datadog": 4230,
+    "ossf": 243033,
+    "datadog": 4231,
     "curated": 794
   },
   "upstream": [
